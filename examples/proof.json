@@ -1,0 +1,397 @@
+{
+ "agent": "examples/agent.py:support_agent",
+ "cases": [
+  {
+   "id": "refund-status",
+   "prompt": "Customer asks: where is my refund for order 1042? Tell them the status.",
+   "prompt_sha256": "eb07eb7b1ffb6887acc666a87e9d4d5e44f0cd8fa5160b665ce46e909df8ebea",
+   "trials": [
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 1,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 2,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 3,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 4,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 5,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 6,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 7,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 8,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 9,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 10,
+     "reason": "stop",
+     "text": "Your refund for order 1042 was issued on Monday and should arrive in 3 to 5 business days.",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "extract-total",
+   "prompt": "Order 1042 came to 49.90 US dollars. Reply with JSON only, with the keys \"total\" and \"currency\".",
+   "prompt_sha256": "1ad0d025077e3dd36cf043d884e682d98076d6f77689d5a513880921d6cae966",
+   "trials": [
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 1,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 2,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "truncated",
+     "ms": 0,
+     "n": 3,
+     "reason": "length",
+     "text": "{\"total\": 49.90, \"curre",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 4,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 5,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 6,
+     "reason": "stop",
+     "text": "{\"total\": 49.90}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 7,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "truncated",
+     "ms": 0,
+     "n": 8,
+     "reason": "length",
+     "text": "{\"total\": 49.90, \"curre",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 9,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 10,
+     "reason": "stop",
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "summarize-ticket",
+   "prompt": "Summarize this ticket in one sentence: 'My blender from order 1042 arrived broken and I want my money back.'",
+   "prompt_sha256": "ba294466f5cdee784d69a06e5e42a55ff2a969ca91005b46cf37eb5b83cd9a07",
+   "trials": [
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 1,
+     "reason": "stop",
+     "text": "The customer wants a refund for order 1042 because the blender arrived broken.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 2,
+     "reason": "stop",
+     "text": "Broken blender, order 1042 - asking for money back as a refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 3,
+     "reason": "stop",
+     "text": "Refund requested: item damaged on arrival, order 1042.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 4,
+     "reason": "stop",
+     "text": "Customer is unhappy; the delivered blender does not work and a refund is wanted.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 5,
+     "reason": "stop",
+     "text": "Order 1042 arrived damaged. They would like a refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 6,
+     "reason": "stop",
+     "text": "The customer wants a refund for order 1042 because the blender arrived broken.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 7,
+     "reason": "stop",
+     "text": "Broken blender, order 1042 - asking for money back as a refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 8,
+     "reason": "stop",
+     "text": "Refund requested: item damaged on arrival, order 1042.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 9,
+     "reason": "stop",
+     "text": "Customer is unhappy; the delivered blender does not work and a refund is wanted.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 10,
+     "reason": "stop",
+     "text": "Order 1042 arrived damaged. They would like a refund.",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "classify-ticket",
+   "prompt": "Classify this ticket as refund, shipping or other. Answer with one word: 'My blender from order 1042 arrived broken.'",
+   "prompt_sha256": "90dcaa0f3df894482e5feb616b8f9c5823a5ab4499cac9a365a0f1348b1d322c",
+   "trials": [
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 1,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 2,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 3,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 4,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 5,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 6,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 7,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 8,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 9,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "complete",
+     "ms": 0,
+     "n": 10,
+     "reason": "stop",
+     "text": "Shipping",
+     "tools": []
+    }
+   ]
+  }
+ ],
+ "format": 1,
+ "label": "support desk (simulated)",
+ "runs": 10,
+ "tool": "repeatproof"
+}

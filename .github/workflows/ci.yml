@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: python -m pip install .
+      - name: Unit tests
+        run: python -W error -m unittest discover -s tests -t . -v
+      - name: Smoke test the CLI
+        run: |
+          repeatproof --version
+          repeatproof demo || test $? -eq 1
+          repeatproof demo --json > demo.json || test $? -eq 1
+          repeatproof demo --markdown > demo.md || test $? -eq 1
+          test -s demo.json
+          repeatproof ci 9 10
+          repeatproof need --target 0.95
+      - name: Re-check the committed proof with no model
+        run: |
+          repeatproof verify examples/proof.json --tasks examples/tasks.json
+          repeatproof replay examples/proof.json --tasks examples/tasks.json --markdown >> "$GITHUB_STEP_SUMMARY" || test $? -eq 1
+          repeatproof replay examples/proof.json --tasks examples/tasks.json --json > replay.json || test $? -eq 1
+          python -c "import json; d = json.load(open('replay.json')); assert d['verdict'] == 'FAIL', d['verdict']"
+      - name: Gate on the committed json-repair proof (needs no model and no json-repair install)
+        run: |
+          repeatproof verify examples/dogfood/proof.json --tasks examples/dogfood/tasks.json
+          repeatproof replay examples/dogfood/proof.json --tasks examples/dogfood/tasks.json --target 0.9
+      - name: Mutation check (breaks the code 26 ways, the tests must catch every one)
+        run: python scripts/mutation_check.py

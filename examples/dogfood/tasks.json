@@ -1,0 +1,42 @@
+{
+  "name": "json-repair, run as a command",
+  "cases": [
+    {
+      "id": "fence-quotes-literals",
+      "prompt": "```json\n{'name': 'Ana', active: True, tags: ['a', 'b',],}\n```",
+      "checks": [
+        {"type": "json_valid"},
+        {"type": "json_equals", "path": "name", "value": "Ana"},
+        {"type": "json_equals", "path": "active", "value": true},
+        {"type": "json_equals", "path": "tags.1", "value": "b"}
+      ]
+    },
+    {
+      "id": "cut-off-order",
+      "prompt": "{\"order\": 1042, \"items\": [{\"sku\": \"A1\", \"qty\": 2}, {\"sku\": \"B2\"",
+      "checks": [
+        {"type": "json_valid"},
+        {"type": "json_equals", "path": "order", "value": 1042},
+        {"type": "json_equals", "path": "items.1.sku", "value": "B2"}
+      ]
+    },
+    {
+      "id": "comment-and-none",
+      "prompt": "{\"ok\": True, \"n\": None, // note\n \"x\": 1,}",
+      "checks": [
+        {"type": "json_valid"},
+        {"type": "json_equals", "path": "ok", "value": true},
+        {"type": "json_equals", "path": "n", "value": null},
+        {"type": "json_equals", "path": "x", "value": 1}
+      ]
+    },
+    {
+      "id": "chatty-lead-in",
+      "prompt": "Sure! Here you go: {\"a\": 1}",
+      "checks": [
+        {"type": "json_valid"},
+        {"type": "json_equals", "path": "a", "value": 1}
+      ]
+    }
+  ]
+}

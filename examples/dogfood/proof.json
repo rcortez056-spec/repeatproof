@@ -1,0 +1,1477 @@
+{
+ "agent": "python3 -m json_repair --compact",
+ "cases": [
+  {
+   "id": "fence-quotes-literals",
+   "prompt": "```json\n{'name': 'Ana', active: True, tags: ['a', 'b',],}\n```",
+   "prompt_sha256": "cad7c978b47413ccb89fbbb2ad19224106053a4851df154883537e8442cee199",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 1,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 2,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 3,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 42,
+     "n": 4,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 53,
+     "n": 5,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 51,
+     "n": 6,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 35,
+     "n": 7,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 8,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 43,
+     "n": 9,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 10,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 11,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 42,
+     "n": 12,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 13,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 14,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 15,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 16,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 17,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 18,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 19,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 20,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 21,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 54,
+     "n": 22,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 47,
+     "n": 23,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 24,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 25,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 26,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 27,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 41,
+     "n": 28,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 29,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 30,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 31,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 32,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 33,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 34,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 35,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 36,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 41,
+     "n": 37,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 38,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 39,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 40,
+     "reason": null,
+     "text": "{\"name\":\"Ana\",\"active\":true,\"tags\":[\"a\",\"b\"]}",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "cut-off-order",
+   "prompt": "{\"order\": 1042, \"items\": [{\"sku\": \"A1\", \"qty\": 2}, {\"sku\": \"B2\"",
+   "prompt_sha256": "ec0629d1bca694b9913c01029f60eb20afeafc34dc0f706d764d77fc7462c163",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 1,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 2,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 3,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 4,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 41,
+     "n": 5,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 6,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 7,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 8,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 9,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 10,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 11,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 12,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 13,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 14,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 15,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 16,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 17,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 18,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 19,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 20,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 21,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 22,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 23,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 24,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 25,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 26,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 27,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 28,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 29,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 30,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 41,
+     "n": 31,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 45,
+     "n": 32,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 33,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 34,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 35,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 36,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 37,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 38,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 39,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 40,
+     "reason": null,
+     "text": "{\"order\":1042,\"items\":[{\"sku\":\"A1\",\"qty\":2},{\"sku\":\"B2\"}]}",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "comment-and-none",
+   "prompt": "{\"ok\": True, \"n\": None, // note\n \"x\": 1,}",
+   "prompt_sha256": "bff5dd07886f104092b64cf2a05a825f172c0bff9be0d3ba53aecf70cd0a07b0",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 1,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 2,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 3,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 35,
+     "n": 4,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 5,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 6,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 7,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 8,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 9,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 10,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 11,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 12,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 13,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 14,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 15,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 16,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 17,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 18,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 19,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 20,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 35,
+     "n": 21,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 45,
+     "n": 22,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 23,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 24,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 25,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 26,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 27,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 28,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 29,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 30,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 31,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 32,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 53,
+     "n": 33,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 34,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 35,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 36,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 37,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 38,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 39,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 42,
+     "n": 40,
+     "reason": null,
+     "text": "{\"ok\":true,\"n\":null,\"x\":1}",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "chatty-lead-in",
+   "prompt": "Sure! Here you go: {\"a\": 1}",
+   "prompt_sha256": "9c1735b727c62cc45db2bf0a737e945e1dfa0b5bc4da7147d8a76e3957264b7a",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 1,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 2,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 3,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 4,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 5,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 6,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 7,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 8,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 9,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 41,
+     "n": 10,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 11,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 12,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 13,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 14,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 15,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 16,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 56,
+     "n": 17,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 56,
+     "n": 18,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 56,
+     "n": 19,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 20,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 21,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 55,
+     "n": 22,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 46,
+     "n": 23,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 24,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 25,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 40,
+     "n": 26,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 27,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 28,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 29,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 30,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 53,
+     "n": 31,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 32,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 37,
+     "n": 33,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 34,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 38,
+     "n": 35,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 36,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 37,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 38,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 36,
+     "n": 39,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 39,
+     "n": 40,
+     "reason": null,
+     "text": "{\"a\":1}",
+     "tools": []
+    }
+   ]
+  }
+ ],
+ "format": 1,
+ "label": "json-repair via --cmd",
+ "runs": 40,
+ "tool": "repeatproof"
+}

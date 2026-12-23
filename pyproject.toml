@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repeatproof"
+version = "0.1.0"
+description = "Run an AI agent's tasks many times and prove how often and how steadily it gets them right, then re-check the saved runs in CI with no model."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+dependencies = []
+
+[project.scripts]
+repeatproof = "repeatproof.cli:main"
+
+[tool.setuptools]
+packages = ["repeatproof"]
