@@ -1,0 +1,165 @@
+{
+ "agent": "/tmp/rp-live/recorded.py:answer",
+ "cases": [
+  {
+   "id": "extract-total",
+   "prompt": "Order 1042 came to 49.90 US dollars. Reply with JSON only, with the keys \"total\" and \"currency\".",
+   "prompt_sha256": "1ad0d025077e3dd36cf043d884e682d98076d6f77689d5a513880921d6cae966",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 1,
+     "reason": null,
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 2,
+     "reason": null,
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 3,
+     "reason": null,
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 4,
+     "reason": null,
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 5,
+     "reason": null,
+     "text": "{\"total\": 49.90, \"currency\": \"USD\"}",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "summarize-ticket",
+   "prompt": "Summarize this ticket in one sentence: 'My blender from order 1042 arrived broken and I want my money back.'",
+   "prompt_sha256": "ba294466f5cdee784d69a06e5e42a55ff2a969ca91005b46cf37eb5b83cd9a07",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 1,
+     "reason": null,
+     "text": "The customer's blender from order 1042 arrived broken, and they want a refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 2,
+     "reason": null,
+     "text": "Blender from order 1042 arrived broken and the customer wants a full refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 3,
+     "reason": null,
+     "text": "Blender from order 1042 arrived broken and the customer wants a full refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 4,
+     "reason": null,
+     "text": "Customer reports that the blender from order 1042 arrived broken and requests a full refund.",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 5,
+     "reason": null,
+     "text": "A customer says the blender from order 1042 arrived broken and asks for a full refund.",
+     "tools": []
+    }
+   ]
+  },
+  {
+   "id": "classify-ticket",
+   "prompt": "Classify this ticket as refund, shipping or other. Answer with one word: 'My blender from order 1042 arrived broken.'",
+   "prompt_sha256": "90dcaa0f3df894482e5feb616b8f9c5823a5ab4499cac9a365a0f1348b1d322c",
+   "trials": [
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 1,
+     "reason": null,
+     "text": "Refund",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 2,
+     "reason": null,
+     "text": "Shipping",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 3,
+     "reason": null,
+     "text": "Refund",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 4,
+     "reason": null,
+     "text": "Refund",
+     "tools": []
+    },
+    {
+     "error": null,
+     "finish": "unknown",
+     "ms": 0,
+     "n": 5,
+     "reason": null,
+     "text": "Refund",
+     "tools": []
+    }
+   ]
+  }
+ ],
+ "format": 1,
+ "label": "support desk (live, Claude Haiku)",
+ "runs": 5,
+ "tool": "repeatproof"
+}

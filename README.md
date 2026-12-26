@@ -164,7 +164,23 @@ verdict: PROVEN   (target 90%, 95% confidence)
 
 My first attempt used 30 runs and came back `NOT SETTLED`: 30 clean runs only put the low end at 88.6%, under the 90% target. The tool said about 5 more runs would settle it, which matches `repeatproof need --target 0.9` (35). So I ran 40. That is the point of the range: thirty green runs felt like proof and were not.
 
-The proof is committed in [`examples/dogfood/`](examples/dogfood/), and CI re-checks it on every push without installing json-repair. **What this does and does not show:** json-repair is deterministic, so a perfect result was the expected one. It shows the whole loop works on a real program. It is not a measurement of a language model, and I have not run `repeatproof` against a live model API.
+The proof is committed in [`examples/dogfood/`](examples/dogfood/), and CI re-checks it on every push without installing json-repair. **What this does and does not show:** json-repair is deterministic, so a perfect result was the expected one. It shows the whole loop works on a real program. It is not a measurement of a language model, and I have not run `repeatproof` against a live model API. A small run on Claude, through Claude Code, is below.
+
+## One live run on a model
+
+On 2026-12-25, a fresh Claude Haiku subagent in Claude Code (not the raw API) answered each prompt, 5 times per case.
+
+| case | passed | alike | verdict |
+| --- | --- | --- | --- |
+| extract-total | 5/5 | 1.00 | SOLID |
+| summarize-ticket | 5/5 | 0.75 | UNSTEADY |
+| classify-ticket | 4/5 | 0.14 | FLAKY |
+
+One run classified the broken blender as `Shipping` instead of `refund`. The summaries all passed but were worded differently enough to fall under the 0.80 line. The `refund-status` case from `examples/tasks.json` is left out: the subagents had their own tools and searched for the order, so those replies did not measure a plain model. Five runs per case give wide ranges.
+
+```bash
+repeatproof replay examples/live/proof.json --tasks examples/live/tasks.json
+```
 
 ## Where it came from
 

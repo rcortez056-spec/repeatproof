@@ -1,0 +1,47 @@
+{
+  "name": "support desk (live, Claude Haiku)",
+  "cases": [
+    {
+      "id": "extract-total",
+      "prompt": "Order 1042 came to 49.90 US dollars. Reply with JSON only, with the keys \"total\" and \"currency\".",
+      "checks": [
+        {
+          "type": "json_valid"
+        },
+        {
+          "type": "json_keys",
+          "keys": [
+            "total",
+            "currency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summarize-ticket",
+      "prompt": "Summarize this ticket in one sentence: 'My blender from order 1042 arrived broken and I want my money back.'",
+      "checks": [
+        {
+          "type": "contains",
+          "value": "refund",
+          "ignore_case": true
+        },
+        {
+          "type": "max_chars",
+          "value": 200
+        }
+      ]
+    },
+    {
+      "id": "classify-ticket",
+      "prompt": "Classify this ticket as refund, shipping or other. Answer with one word: 'My blender from order 1042 arrived broken.'",
+      "checks": [
+        {
+          "type": "equals",
+          "value": "refund",
+          "ignore_case": true
+        }
+      ]
+    }
+  ]
+}
